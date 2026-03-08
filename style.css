@@ -1,0 +1,236 @@
+.title {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.navbar {
+    display: flex;
+    justify-content: center;
+}
+.navbar ul{
+    list-style: None;
+    display: flex;
+    gap: 2rem;
+    font-size: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color:black;
+    text-transform: uppercase;   
+}
+.navbar a:hover {
+    color: orange;
+}
+.main-img {
+    background-image: url("./main.jpg") ;
+    background-position: center;
+    background-size: cover;
+    height: 540px;
+}
+#main-text {
+    position: relative;
+    text-align: center;
+    padding: 150px 0 40px 0;
+    font-size: 40px;
+}
+#main-btn {
+    cursor: pointer; 
+    width: 120px;
+    height: 50px;
+    display: block;
+    background-color: orange;
+    color: white;
+    font-size: 20px;
+    margin: 0 auto;
+    border-radius: 3px;
+    border: none;
+}
+#main-btn:hover {
+    background-color: blue;
+}
+
+.atout-container {
+    display: flex;
+    justify-content: center;
+    /* flex-wrap: wrap; */
+    gap: 100px;
+}
+
+
+.planifier-container {
+    position: relative;
+    text-align: center;
+    max-width: 250px;
+}
+.planifier-container p{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-family: Arial;
+}
+.organiser-container {
+    position: relative;
+    text-align: center;
+    max-width: 250px;
+}
+.organiser-container p{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-family: Arial;
+}
+
+.voyage-container {
+    position: relative;
+    text-align: center;
+    max-width: 250px;
+}
+.voyage-container p{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-family: Arial;
+}
+
+.partir-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    background-color: rgb(235,235,235);
+    height: 450px;
+}
+
+.famille-container {
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    width: 400px;
+    height: 250px;
+    background-image: url(./article-image-1.jpg);
+    
+}
+.evader-container {
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    width: 400px;
+    height: 250px;
+    background-image: url(./article-image-2.jpg);
+    
+}
+.famille-texte {
+    background-color: rgb(255,255,255,0.95);
+    width: 50%;
+    text-align: center;
+    border-radius: 10px 0 0 10px;
+    padding: 20px;
+}
+.famille-texte h3 {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 20px;
+}
+.famille-texte button{
+    background-color: orange;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: 100px;
+    height: 50px;
+    font-size: 15px;
+    border-radius: 3px;
+}
+.famille-texte button:hover {
+    background-color: blue;
+}
+.contact-container {
+    text-align: center;
+    padding: 20px 60px;
+}
+
+.contact-texte h3 {
+    width: 400px;
+    border-bottom: 2px solid #02b8dd;
+    padding-bottom: 20px;
+    font-family: arial;
+    margin: 0 auto 20px ;
+}
+.contact-input label {
+    font-size: 25px;
+}
+#name, #mail {
+    font-size: 20px;
+}
+#btn {
+    font-size: 25px;
+    background-color: rgb(0, 132, 255);
+    color: white;
+    cursor: pointer;
+}
+
+footer {
+    height: 260px;
+    background-color: #444;
+}
+footer h1 {
+    color: #fff;
+    text-align: center;
+    font-family: arial;
+    padding-top: 80px;
+}
+.copyright {
+    text-align: center;
+    font-weight: bold;
+    padding-top: 30px;
+    color: #777;
+}
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+    .title {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    /* HERO */
+    #main-text {
+        font-size: 28px;
+        padding: 80px 0 20px 0;
+    }
+
+    #main-btn {
+        width: 100px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    /* ATOUTS */
+    .atout-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    /* CARTES FAMILLE / EVADER */
+    .famille-container,
+    .evader-container {
+        width: 90%;
+        height: auto;
+        background-size: cover;
+    }
+
+    .famille-texte {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    /* CONTACT */
+    .contact-input {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+}
